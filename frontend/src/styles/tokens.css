@@ -1,0 +1,50 @@
+:root {
+  --oxford: #02122f;
+  --storm: #23354d;
+  --steel: #495b7d;
+  --frost: #8ba3c5;
+  --moonlight: #f0ecdd;
+  --white: #ffffff;
+  --ivory: #faf9f5;
+
+  --bg-app: var(--ivory);
+  --bg-surface: var(--white);
+  --bg-subtle: #f4f1e8;
+  --bg-sidebar: var(--oxford);
+  --bg-sidebar-hover: #0c2248;
+  --bg-sidebar-active: var(--storm);
+
+  --text-primary: var(--oxford);
+  --text-secondary: var(--storm);
+  --text-muted: var(--steel);
+  --text-on-dark: var(--moonlight);
+
+  --brand-primary: var(--oxford);
+  --brand-primary-hover: var(--storm);
+  --brand-accent: var(--storm);
+  --brand-tint: #e7eef8;
+
+  --status-success-bg: #ecfdf5;
+  --status-success-text: #047857;
+  --status-warn-bg: #fffbeb;
+  --status-warn-text: #b45309;
+  --status-error-bg: #fef2f2;
+  --status-error-text: #b91c1c;
+
+  --border-light: #e4e0d4;
+  --border-medium: #d4d0c4;
+
+  --shadow-sm: 0 1px 2px rgba(2, 18, 47, 0.06);
+  --shadow-md: 0 10px 28px rgba(2, 18, 47, 0.08);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --control-h: 42px;
+}

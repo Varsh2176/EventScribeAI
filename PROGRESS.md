@@ -1,0 +1,28 @@
+# EventScribe AI — Build Progress
+
+- [x] Blueprint extracted (9-page architecture & requirements)
+- [x] Phase 1: Project structure, SQLite schema, config, auth, core FastAPI setup
+- [x] Phase 2: Document upload, parsers, classifier, embeddings, FAISS RAG pipeline
+- [x] Phase 3: Verification engine, analytics, GroqCloud/Ollama/Mock LLM providers, template studio, report generator
+- [x] Phase 4: React frontend (Landing, Dashboard, Workflow, Verification, Template Studio)
+- [x] Phase 5: Report Editor with side-by-side evidence, version history, DOCX/PDF/ZIP exports, Archive, Settings
+- [x] Phase 6: Integration tests, Vite production build, live endpoint probe, README, deployment configs
+- [x] Post-testing targeted improvements:
+  - Unified A4 paginated preview (`ReportRenderer.jsx`), centered A4 HTML/CSS renderer (`html_renderer.py`), Playwright/Chromium PDF export + ReportLab fallback, and matching DOCX styling (`export_service.py`)
+  - Fixed CSV/text classification (`classifier.py`) and added inline manual category correction (`PATCH /api/documents/{id}/category`)
+  - Fixed speaker extraction (`Resource Person / Trainer`), separated `registered_participants` vs `attended_participants`, and added profile-vs-document date contradiction detection (`verify_service.py`)
+  - Fixed feedback CSV analytics with VADER sentiment counts & percentages, rating distribution, common themes, and 2-panel feedback chart (`analytics_service.py`)
+  - Improved FAISS RAG retrieval with relevance filtering, overlap deduplication, section weighting, and active Hugging Face embedding mode indicator (`vector_store.py`)
+  - Replaced xAI Grok with **GroqCloud API** (`https://api.groq.com/openai/v1`, `openai/gpt-oss-120b`, dynamic `/models` discovery), retained Mock & Ollama Local AI (`llama3.2:latest`)
+- [x] Final polish & report quality improvements:
+  - Separated internal verification warnings/placeholders from final reports and exports (`report_formatter.py`, `ReportEditorPage.jsx` pre-approval warning)
+  - Upgraded GroqCloud/Ollama/Mock prompts (`llm_provider.py`, `report_generator.py`) to eliminate raw filenames, omit unavailable optional details naturally, distinguish registered/attended/respondents, and separate objectives from verified outcomes
+  - Added clean numbered citations (`[1]`, `[2]`, `[3]`) and a consolidated **Source References** section at the end of HTML/PDF/DOCX/React previews (`report_formatter.py`)
+  - Added safe Markdown rendering (bold, italic, headings, lists, tables) across React preview, A4 HTML, Chromium/ReportLab PDF, and DOCX
+  - Centered A4 HTML preview (`@media screen` 210mm sheet on `#e2e8f0` backdrop) in `html_renderer.py`
+- [x] Authentication, workspaces, templates, formatting, and export fixes:
+  - Email and password sign-in, sign-up, logout, session restore, and public/private route separation
+  - Per-user event, document, and report authorization
+  - Smart Template Studio with 15 standard templates, college upload, and custom templates
+  - Report Editor content editing and Format Studio, with template layout applied at generation
+  - PDF, DOCX, and HTML export fixes for alignment, page borders, and content width

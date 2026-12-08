@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: EventScribe
+    folder: EventScribe
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

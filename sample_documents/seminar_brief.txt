@@ -1,0 +1,15 @@
+DEPARTMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+National Seminar on Responsible & Verifiable Generative AI
+Event Date: 2026-11-12
+Venue: Visvesvaraya Auditorium, Main Academic Block
+Coordinator: Dr. Priya Nair
+Speaker: Dr. Arvind Kulkarni, Chief Scientist, Centre for Trustworthy AI
+Duration: 1 Full Day (6 Hours)
+Objective: Educate undergraduate and postgraduate students on retrieval-augmented generation, hallucination prevention, and institutional documentation standards.
+Target Audience: B.Tech and M.Tech students across CSE, AI&DS, and IT departments.
+
+Schedule:
+09:30 AM - 10:00 AM: Registration and Welcome Address
+10:00 AM - 11:30 AM: Keynote Lecture on Evidence-Grounded RAG Architectures
+11:45 AM - 01:00 PM: Live Case Study on Automated Academic Reporting
+02:00 PM - 03:30 PM: Panel Q&A, Feedback Collection, and Vote of Thanks

@@ -1,0 +1,3 @@
+{"split":"val","instruction":"Write the speaker section.","evidence":"Resource person: Ms. Anika Rao conducted the lab.","output":"Ms. Anika Rao conducted the lab [1]."}
+{"split":"val","instruction":"State what is missing.","evidence":"Date: 12 March 2026.","output":"The uploaded documents do not name a resource person or an attendance count."}
+{"split":"val","instruction":"Keep the existing sentence.","evidence":"Outcome: the poster session was completed.","existing":"The department hosted the event.","output":"The department hosted the event. The documented outcome is that the poster session was completed [1]."}

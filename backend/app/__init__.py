@@ -1,0 +1,1 @@
+"""EventScribe AI backend package."""

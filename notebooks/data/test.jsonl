@@ -1,0 +1,3 @@
+{"split":"test","instruction":"Write the activity section from the brief.","evidence":"Dr. Lila Menon demonstrated a tide gauge in Harbour Hall.","output":"Dr. Lila Menon demonstrated a tide gauge in Harbour Hall [1]."}
+{"split":"test","instruction":"Do not invent a participant count.","evidence":"The workshop covered soldering practice.","output":"The uploaded documents do not include a participant count. The documented activity is soldering practice [1]."}
+{"split":"test","instruction":"Write the result when an outcome is present.","evidence":"Outcome: four teams submitted a working prototype.","output":"The documented outcome is that four teams submitted a working prototype [1]."}

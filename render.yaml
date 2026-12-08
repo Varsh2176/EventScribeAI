@@ -1,0 +1,33 @@
+# Render Blueprint for the FastAPI backend.
+# Persistent disks require a paid web service. The free plan has an ephemeral disk.
+services:
+  - type: web
+    name: eventscribe-ai-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: eventscribe-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: LLM_PROVIDER
+        value: groq
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GROQ_API_KEY
+        sync: false
+      - key: EMBEDDING_MODEL
+        value: sentence-transformers/all-MiniLM-L6-v2
+      - key: EVENTSCRIBE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /var/data
+      - key: SQLITE_PATH
+        value: /var/data/eventscribe.db
+      - key: CORS_ORIGINS
+        sync: false
