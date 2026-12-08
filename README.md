@@ -21,7 +21,7 @@ EventScribe AI is a full-stack platform that turns an academic or institutional 
 | Institution | Prasad V. Potluri Siddhartha Institute of Technology, Vijayawada |
 | Live app | https://eventscribeai.vercel.app |
 | Live API | https://eventscribe-ai-backend.onrender.com |
-| Repository | https://github.com/Hariti076/EventScribeAI |
+| Repository | https://github.com/Varsh2176/EventScribeAI |
 
 ### Team Members
 
@@ -317,7 +317,7 @@ You need Python 3.12 and Node.js 20.
 **1. Clone**
 
 ```bash
-git clone https://github.com/Hariti076/EventScribeAI.git
+git clone https://github.com/Varsh2176/EventScribeAI.git
 cd EventScribeAI
 ```
 
